@@ -39,7 +39,7 @@ The firmware answers each key poll with zeros. To push a button, it sends the
 bit of that button for 150 ms. It sends only that bit: if the adjacent bits
 are also 1, the KVM ignores the push.
 
-More data (in Russian): [docs/panel-protocol.md](docs/panel-protocol.md)
+More data: [docs/panel-protocol.md](docs/panel-protocol.md)
 (protocol, timing, datasheet notes), [docs/wiring.md](docs/wiring.md)
 (wiring and the reasons for each part).
 
@@ -162,7 +162,7 @@ the KVM. It does not touch the bus pins.
 |---|---|
 | `firmware/kvm_remote/` | Emulator firmware (Arduino sketch) |
 | `firmware/uart_test/` | UART link test |
-| `docs/` | Protocol and wiring notes (Russian) |
+| `docs/` | Protocol and wiring notes |
 | `scope/` | Python tools for a Rigol DS1000Z oscilloscope (USBTMC): capture and decode the bus |
 | `captures/` | Raw bus captures used for the protocol analysis |
 
