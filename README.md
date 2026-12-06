@@ -136,6 +136,11 @@ when you push a button on the KVM.
 
 The same commands operate on the USB serial port of the Pro Micro.
 
+You can add a button for each port in the Serial Console settings. Use
+**Add Button** and set the command of the button to `1`, `2`, `3` or `4`:
+
+![JetKVM Serial Console settings with buttons for ports 1 to 4](docs/img/jetkvm-serial-console.png)
+
 `x` stops the answers to the key polls for some milliseconds. Do not use it
 many times in sequence on a KVM that operates.
 
