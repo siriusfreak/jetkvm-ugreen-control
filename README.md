@@ -13,6 +13,11 @@ You can then:
 - select port 1, 2, 3 or 4 from the JetKVM serial console,
 - read the active port (the Pro Micro reads the LED data from the KVM).
 
+Tested KVM: UGREEN HDMI KVM Switch 4 in 1 Out, model 55397
+([Amazon.de, ASIN B0GTPLMZBC](https://www.amazon.de/dp/B0GTPLMZBC)).
+It has 4 HDMI inputs, 1 HDMI output, 4 USB 3.0 ports and a wired desktop
+controller.
+
 Status: operates on one KVM (December 2026). All key polls get an answer,
 the active port is correct, and ports 1 to 4 change on command.
 
