@@ -16,6 +16,8 @@ You can then:
 Status: operates on one KVM (December 2026). All key polls get an answer,
 the active port is correct, and ports 1 to 4 change on command.
 
+![Breadboard build: Pro Micro, level shifter and the remote cable](docs/img/breadboard.jpg)
+
 ## How it operates
 
 The KVM and the remote use a 3-wire bus: STB, CLK and DIO (5 V). The chip on
